@@ -22,9 +22,13 @@ After fixing these dependencies, you can install `devtools`, if missing, via the
 ```
 install.packages("devtools")
 ```
-and then install `truncLCdist` via
+and then install `truncLCdist` from GitHub via
 ```
 devtools::install_github("mlambardi/truncLCdist")
+```
+or from GitLab via
+```
+devtools::install_gitlab("mlambardi/truncLCdist")
 ```
 
 Other `R`-only dependencies are installed automatically on some operating systems. If it fails, they can be installed manually via `install.packages()`, since they are available on `CRAN`.
